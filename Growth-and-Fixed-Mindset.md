@@ -15,9 +15,11 @@
 ##Outline
 
 ###I. Introduction
-Essentially the brain is a massive super computer and allows me (and virtually everybody else) to perceive our surrounding environment in ways far exceeding any other species on Earth. With that, it should be noted that the brain needs to be appropriately programmed from birth. The neuronal pathways and shortcuts as well as the constant creation of new brain cells only occurs when the mind is actively stimulated such as one doing algebra or learning a violin concerto. But such tasks, like the aforementioned, can be tedious and down right hard. This concept of hard and challenging were not positive opportunities for growth, but grueling tasks which I avoided. However, in retrospect I understand that I, in a lot of ways, had a fixed mindset (and possibly still do). I am not a virtuoso violinist because I never put the time into it but this can only serve as a positive example of how I am striving to cultivate for myself a perspective and attitude that welcomes challenging, uncomfortable moments. 
+
+>Essentially the brain is a massive super computer and allows me (and virtually everybody else) to perceive and interact with our surrounding environment in ways far exceeding any other species on Earth. With that, it should be noted that the brain needs to be appropriately programmed from birth. The neuronal pathways and shortcuts as well as the constant creation of new brain cells only occurs when the mind is actively stimulated such as one doing algebra or learning a violin concerto. But such tasks, like the aforementioned, can be tedious and down right hard. This concept of hard and challenging were not positive opportunities for growth, but grueling tasks which I avoided. However, in retrospect I understand that I, in a lot of ways, had a fixed mindset (and possibly still do). I am not a virtuoso violinist because I never put the time into it but this can only serve as a positive example of how I am striving to cultivate for myself a perspective and attitude that welcomes challenging, uncomfortable moments. 
 
 ###II. Paragraph 1
+* Violin experience and not putting in the necessary effort
 
 ###III. Paragraph 2
 
