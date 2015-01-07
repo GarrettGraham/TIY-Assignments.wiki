@@ -22,18 +22,11 @@
 * Violin experience and not putting in the necessary effort
 
 ###III. Paragraph 2
+* School <--> Social Life
 
 ###IV. Paragraph 3
+* Family : difficulty in learning to understand my family bc we I am growing into my own person. Fixed mindset stalls emotional maturity and inhibits cultivation of positive familial relationships.
 
 ###V. Conclusion
 
-
-
-
-
-
-
-
-
-
-The hard times are really what teach tenacity and perseverance; an attitude that I can do anything I set my mind to.
+The hard times have really taught me tenacity and an attitude that I can do anything I set my mind to.
